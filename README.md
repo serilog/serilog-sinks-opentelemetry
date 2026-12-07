@@ -1,5 +1,10 @@
 # Serilog.Sinks.OpenTelemetry&nbsp;[![Build status](https://github.com/serilog/serilog-sinks-opentelemetry/actions/workflows/publish.yml/badge.svg?branch=dev)](https://github.com/serilog/serilog-sinks-opentelemetry/actions)&nbsp;[![NuGet Version](https://img.shields.io/nuget/vpre/Serilog.Sinks.OpenTelemetry.svg?style=flat)](https://www.nuget.org/packages/Serilog.Sinks.OpenTelemetry/)
 
+> [!IMPORTANT]
+> _Serilog.Sinks.OpenTelemetry_ development has moved. This core part of the Serilog ecosystem is now maintained in `serilog/serilog`.
+>
+> [Jump to the source code and updated README here.](https://github.com/serilog/serilog/tree/main/src/Serilog.Sinks.OpenTelemetry/README.md)
+
 This Serilog sink transforms Serilog events into OpenTelemetry
 `LogRecord`s and sends them to an OTLP (gRPC or HTTP) endpoint.
 
